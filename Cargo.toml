@@ -1,0 +1,28 @@
+[package]
+name = "mark-of-the-web"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Read and write the Windows Mark-of-the-Web (Zone.Identifier alternate data stream: ZoneId, ReferrerUrl, HostUrl); the format parser works on every OS"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/RiasJ1Dar/mark-of-the-web"
+documentation = "https://docs.rs/mark-of-the-web"
+readme = "README.en.md"
+keywords = ["windows", "motw", "zone-identifier", "smartscreen", "download"]
+categories = ["os::windows-apis", "filesystem", "parser-implementations"]
+authors = ["Viktor Hartunh"]
+exclude = ["/.github"]
+
+[dependencies]
+
+[package.metadata.docs.rs]
+default-target = "x86_64-pc-windows-msvc"
+targets = ["x86_64-pc-windows-msvc", "x86_64-unknown-linux-gnu"]
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
